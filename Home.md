@@ -1,0 +1,1 @@
+## Visit the Toolbar Extras website for the [official documentation for this Add-On plugin](https://toolbarextras.com/docs-category/add-ons/givewp-addon/)
